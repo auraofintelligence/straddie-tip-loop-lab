@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Straddie Tip Loop Lab favicon">
+  <rect width="64" height="64" rx="12" fill="#17332f"/>
+  <path d="M18 18h28v10H18z" fill="#f6f2e8"/>
+  <path d="M18 31h28v15H18z" fill="#00a1a6"/>
+  <path d="M23 25h18" stroke="#17332f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M21 44c5-9 14-12 22-7" fill="none" stroke="#f0c64a" stroke-width="4" stroke-linecap="round"/>
+  <path d="m42 35 2 9-9-2" fill="none" stroke="#f0c64a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="25" cy="38" r="3" fill="#f6f2e8"/>
+  <circle cx="35" cy="38" r="3" fill="#f6f2e8"/>
+</svg>
