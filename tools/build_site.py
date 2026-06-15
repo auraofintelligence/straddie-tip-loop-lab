@@ -503,7 +503,7 @@ FORMS_BODY = f"""
 SOURCES_BODY = f"""
 {section(
     "Public source trail.",
-    "This page keeps the public trail easy to inspect without exposing local Windows paths or treating draft notes as authority.",
+    "This page keeps the public trail easy to inspect, question and extend.",
     grid([
         {"title": "Federal funding inquiry submissions", "text": "The Parliament of Australia submissions page lists Mr Luke Nathan Hayes as submission 2 for the Local Government Funding and Fiscal Sustainability inquiry.", "href": "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Regional_Development_Infrastructure_and_Transport/LocalGovernmentFunding/Submissions", "link": "Open APH submissions", "icon": "source"},
         {"title": "Actual submission 2 PDF", "text": "The APH document store PDF contains the incomplete ledger, C-Hour, Community Sovereign Wealth Fund and regenerative-asset carve-out argument.", "href": "https://www.aph.gov.au/DocumentStore.ashx?id=b0bb44ad-3515-4c22-bdb7-d5db605f6e0a&subId=780115", "link": "Open PDF", "icon": "source"},
@@ -519,30 +519,6 @@ SOURCES_BODY = f"""
     ], columns="two")
 )}
 
-{split(
-    "Local files reviewed.",
-    [
-        "The site also draws from Luke's ecosystem briefing, the processed Markdown copy of the Local Government Funding Inquiry submission, and the local Mineral Moonshots source data for the Super-Computers of North Straddie brief.",
-        "Those local files guide framing, but public readers get public links first. Any private notes, draft assumptions or unverified leads stay out of the public claim layer."
-    ],
-    "Public boundary",
-    "This source page is a trail, not a proof that any partner, Council, operator, Traditional Owner group or government body has approved the project."
-)}
-
-{section(
-    "Generated visual assets.",
-    "Hero images were generated for this project, then converted into WebP files for fast loading. Prompts are summarised in docs/image-prompts.md.",
-    grid([
-        {"title": "Home hero", "text": "Lawful pre-tip reuse depot beside coastal bushland."},
-        {"title": "Stream hero", "text": "Sorted plastics, metals, cardboard, glass and electronics as teachable material stock."},
-        {"title": "Loop hero", "text": "Covered intake, triage bench, secure storage and clear workflow."},
-        {"title": "Microfactory hero", "text": "Small robot, 3D printers, recycled filament and electronics bench."},
-        {"title": "Governance hero", "text": "Evidence table, model depot, policy notes and public ledger mood."},
-        {"title": "Ecosystem hero", "text": "Connected physical model of the wider Straddie prototype network."},
-        {"title": "Forms hero", "text": "Markdown desk, material samples, scale and public-review records."},
-        {"title": "Sources hero", "text": "Documents, island map, material samples and source trail desk."},
-    ], columns="four", kind="info-card")
-)}
 """
 
 
@@ -647,11 +623,11 @@ PAGES = [
         "label": "Sources",
         "file": "sources.html",
         "title": "Sources | Straddie Tip Loop Lab",
-        "description": "Public source links and image prompt notes for the Straddie Tip Loop Lab site.",
+        "description": "Public source links for the Straddie Tip Loop Lab site.",
         "hero": "assets/img/heroes/sources-trail.webp",
         "alt": "A clean source-trail desk with blank documents, island map, material samples and coastal light through a window.",
         "heading": "What supports the idea?",
-        "lede": "Source links, local files and public boundaries help the project stay open to correction.",
+        "lede": "Source links help the project stay easy to inspect, question and improve.",
         "buttons": [("Open field records", "forms.html", "primary"), ("Back home", "index.html", "secondary")],
         "body": SOURCES_BODY,
     },
@@ -710,28 +686,11 @@ def render_page(page):
 def write_docs():
     source_notes = """# Source Notes For Straddie Tip Loop Lab
 
-This note keeps the public source trail readable without exposing local Windows paths.
+This note keeps the public source trail readable and easy to revisit.
 
 ## Main Public Framing
 
 The site is a question-led sister repo to Straddie Maker-Space Lab. It explores lawful pre-tip diversion, repair, reuse, material recovery, battery and data sovereignty literacy, AI-assisted sorting, robotics, 3D printing, electronics benches and local microfactory capability.
-
-The public boundary is consistent across the site:
-
-- no approval claim
-- no unauthorised taking from any waste centre
-- no permission to bypass waste-centre rules or consent
-- no legal, engineering or waste-operation advice
-- no claim that any Council, operator, Traditional Owner group, government body or partner has approved the idea
-
-## Local Documents Reviewed
-
-- Aura Ecosystem Briefing / Luke and ecosystem context
-- Local Government Funding Inquiry submission Markdown supplied locally
-- Existing Straddie Maker-Space Lab pages, especially the Tip Loop seed page
-- Existing public repo patterns for Sandworm, Clean Energy, Ferry Terminal, Ready S.E.T. Trust Hub and P4A C-Hour material
-- How to Use Markdown with AI for portable context-packet and browser-local builder patterns
-- Mineral Moonshots Super-Computers of North Straddie source data
 
 ## Public Sources Linked
 
